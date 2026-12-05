@@ -1,0 +1,15 @@
+{
+  "name": "pagelense",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Boilerplate Chrome extension (Manifest V3, plain JavaScript, no build step).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check background/service-worker.js && node --check content/content.js && node --check popup/popup.js && node --check options/options.js",
+    "lint": "npx eslint .",
+    "format": "npx prettier --write ."
+  }
+}

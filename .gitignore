@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local secrets / environment
+.env
+.env.*
+
+# Editor / OS noise
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Packed extension artifacts
+*.zip
+*.crx
+*.pem

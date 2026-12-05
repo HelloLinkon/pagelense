@@ -1,0 +1,2 @@
+/* Styles injected into matching pages by the content script.
+ * Prefer unique class names / a shadow root to avoid clashing with page CSS. */
