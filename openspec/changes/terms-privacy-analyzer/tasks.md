@@ -16,15 +16,15 @@
 
 ## 1. Foundation (Track 0 — blocking)
 
-- [ ] 1.1 Update `manifest.json` with `sidePanel`, `offscreen`, and `host_permissions` for `<all_urls>`, add `side_panel.default_path`, and keep existing entries; verify the extension loads unpacked with no manifest error and `npm run check` passes.
-- [ ] 1.2 Create `lib/contracts.js` with the `DocumentCandidate`, `ExtractedDocument`, `AnalysisResult`, `AnalysisState`, `CacheEntry` typedefs, mock factories, and runtime validators from design.md D3; verify `node --test tests/contracts.test.js` passes for valid and invalid fixtures.
-- [ ] 1.3 Create `lib/messaging.js` with message-type constants, `sendMessage` wrappers, and a `broadcastState` helper for the protocol in design.md D4; verify importing it in a page logs no errors and unit tests cover message shape validation.
-- [ ] 1.4 Create `lib/storage.js` with typed `getLocal`/`setLocal`/`getSync`/`setSync` helpers, schema-version handling, and a key-masking helper; verify unit tests cover masking and schema rejection.
-- [ ] 1.5 Create `lib/config.js` (defaults: provider, model, freshness window, cache limit, stage timeout, run budget) and `lib/prompts.js` skeleton with a `PROMPT_VERSION` constant and the analysis JSON schema; verify defaults are exported and referenced by a test.
-- [ ] 1.6 Create `lib/psl.js` with a registrable-domain resolver and hostname fallback; verify unit tests cover `www.example.com`, `app.example.com`, and a multi-part suffix such as `example.co.uk`.
-- [ ] 1.7 Add a `test` script (`node --test`) to `package.json` and a `tests/` convention; verify `npm test` runs and reports passing tests.
-- [ ] 1.8 Create empty module skeletons and exported signatures for every track (`discovery`, `extraction`, `analysis`, `providers`, `cache`, `orchestrator`, `settings`, UI helpers) so parallel tracks compile; verify `npm run check` passes and the extension still loads.
-- [ ] 1.9 Document the shared contracts and message protocol in `docs/tracks/foundation.md`; verify every typedef in design.md D3 appears in the doc.
+- [x] 1.1 Update `manifest.json` with `sidePanel`, `offscreen`, and `host_permissions` for `<all_urls>`, add `side_panel.default_path`, and keep existing entries; verify the extension loads unpacked with no manifest error and `npm run check` passes.
+- [x] 1.2 Create `lib/contracts.js` with the `DocumentCandidate`, `ExtractedDocument`, `AnalysisResult`, `AnalysisState`, `CacheEntry` typedefs, mock factories, and runtime validators from design.md D3; verify `node --test tests/contracts.test.js` passes for valid and invalid fixtures.
+- [x] 1.3 Create `lib/messaging.js` with message-type constants, `sendMessage` wrappers, and a `broadcastState` helper for the protocol in design.md D4; verify importing it in a page logs no errors and unit tests cover message shape validation.
+- [x] 1.4 Create `lib/storage.js` with typed `getLocal`/`setLocal`/`getSync`/`setSync` helpers, schema-version handling, and a key-masking helper; verify unit tests cover masking and schema rejection.
+- [x] 1.5 Create `lib/config.js` (defaults: provider, model, freshness window, cache limit, stage timeout, run budget) and `lib/prompts.js` skeleton with a `PROMPT_VERSION` constant and the analysis JSON schema; verify defaults are exported and referenced by a test.
+- [x] 1.6 Create `lib/psl.js` with a registrable-domain resolver and hostname fallback; verify unit tests cover `www.example.com`, `app.example.com`, and a multi-part suffix such as `example.co.uk`.
+- [x] 1.7 Add a `test` script (`node --test`) to `package.json` and a `tests/` convention; verify `npm test` runs and reports passing tests.
+- [x] 1.8 Create empty module skeletons and exported signatures for every track (`discovery`, `extraction`, `analysis`, `providers`, `cache`, `orchestrator`, `settings`, UI helpers) so parallel tracks compile; verify `npm run check` passes and the extension still loads.
+- [x] 1.9 Document the shared contracts and message protocol in `docs/tracks/foundation.md`; verify every typedef in design.md D3 appears in the doc.
 
 ## 2. Track A — Legal Document Discovery
 

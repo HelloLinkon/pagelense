@@ -33,6 +33,9 @@
     }
   ],
   "options_page": "options/options.html",
-  "permissions": ["storage", "activeTab"],
-  "host_permissions": []
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "permissions": ["storage", "activeTab", "sidePanel", "offscreen"],
+  "host_permissions": ["<all_urls>"]
 }

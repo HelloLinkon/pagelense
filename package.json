@@ -2,14 +2,16 @@
   "name": "pagelense",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Boilerplate Chrome extension (Manifest V3, plain JavaScript, no build step).",
   "license": "MIT",
   "engines": {
     "node": ">=18"
   },
   "scripts": {
-    "check": "node --check background/service-worker.js && node --check content/content.js && node --check popup/popup.js && node --check options/options.js",
+    "check": "node --check background/service-worker.js && node --check background/discovery.js && node --check background/extraction.js && node --check background/analysis.js && node --check background/cache.js && node --check background/orchestrator.js && node --check background/providers/index.js && node --check background/providers/openai-compatible.js && node --check background/providers/anthropic.js && node --check content/content.js && node --check popup/popup.js && node --check options/options.js && node --check sidepanel/sidepanel.js && node --check offscreen/offscreen.js && node --check lib/contracts.js && node --check lib/messaging.js && node --check lib/storage.js && node --check lib/config.js && node --check lib/prompts.js && node --check lib/psl.js && node --check lib/settings.js && node --check lib/ui/render.js",
     "lint": "npx eslint .",
-    "format": "npx prettier --write ."
+    "format": "npx prettier --write .",
+    "test": "node --test"
   }
 }
