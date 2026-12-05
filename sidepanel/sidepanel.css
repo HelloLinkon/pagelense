@@ -1,0 +1,14 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: #fafaf7; color: #1f2937; }
+.panel { padding: 16px; }
+.panel__title { margin: 0; font-size: 20px; }
+.panel__subtitle { margin: 4px 0 0; color: #4b5563; font-size: 13px; }
+.panel__state, .panel__result { margin-top: 16px; }
+.notice { border-left: 4px solid #b45309; background: #fffbeb; padding: 10px 12px; font-size: 13px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge--high { background: #fee2e2; color: #991b1b; }
+.badge--medium { background: #fef3c7; color: #92400e; }
+.badge--low { background: #dcfce7; color: #166534; }
+.finding { border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px; margin-top: 10px; background: #fff; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
